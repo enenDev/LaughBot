@@ -1,0 +1,9 @@
+-
+- create new branch from this
+- clean the code and make it ready for gemini or any other model
+- keep the model name and key in .env file
+- note down all the features implemented in very presentable and prpfessonal way
+- create the readme very clearly
+- add other features as well
+- finalize the code
+- push the code
